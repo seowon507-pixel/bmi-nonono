@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 bmi_calculator.py)",
+      "Bash(disown)",
+      "Bash(kill 6248)",
+      "Bash(open -a Terminal .)",
+      "Bash(echo \"SHELL PID: $$\")",
+      "Read(//private/tmp/**)",
+      "Bash(python3 -c \"import tkinter; r=tkinter.Tk\\(\\); print\\('Tk created, winfo_screenwidth=', r.winfo_screenwidth\\(\\)\\); r.destroy\\(\\)\")",
+      "Bash(osascript *)"
+    ]
+  }
+}
